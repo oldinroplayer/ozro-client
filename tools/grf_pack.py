@@ -20,15 +20,26 @@ GRF_MAGIC = b"Master of Magic\x00"
 
 
 def normalize_component(part: bytes) -> bytes:
-    """Convert UTF-8 encoded mojibake back to the original CP949 bytes."""
+    """Normalize a path component to CP949 bytes for the GRF table.
+
+    Accepts either a real UTF-8 Korean folder name, or the classic
+    UTF-8-encoded latin1(mojibake of CP949) layout used in older stages.
+    """
     if part.isascii():
         return part
+    # Real Unicode path on disk (e.g. …/유저인터페이스/…)
+    try:
+        raw = part.decode("utf-8").encode("cp949")
+        return raw
+    except (UnicodeDecodeError, UnicodeEncodeError):
+        pass
+    # Mojibake folder: UTF-8 bytes of latin1(cp949)
     try:
         raw = part.decode("utf-8").encode("latin1")
         raw.decode("cp949")
+        return raw
     except (UnicodeDecodeError, UnicodeEncodeError):
         return part
-    return raw
 
 
 def iter_files(root: bytes, prefix: bytes):
