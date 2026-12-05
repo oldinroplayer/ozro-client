@@ -6,6 +6,7 @@ Parche de cliente de Ragnarok Online para **OzRagnarok** (3 jugadores). Se manti
 
 - `docs/client-assets.md` — carpetas, tipos de archivo y cableado (mapas/alias, items, mobs/NPCs identity+jobname, ACT→wav, inventario).
 - `docs/ragexe-internals.md` — parches del `OzRo.exe`.
+- Cutins de diálogo (Genkit → `ozro_cutins.grf` → NPC): `../rathena/docs/ozro-design/20-npc-cutins.md`.
 
 ## Estructura
 
