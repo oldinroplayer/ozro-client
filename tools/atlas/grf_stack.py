@@ -51,9 +51,9 @@ class GrfStack:
 
 
 def default_grf_paths(cli_root: Path, client_dir: Path | None = None) -> list[Path]:
-    """Highest priority first (ozro fixes → base data)."""
+    """Highest priority first (overlays → base data)."""
     paths: list[Path] = [
-        cli_root / "patch" / "ozro_fix.grf",
+        cli_root / "patch" / "ozro_cutins.grf",
         cli_root / "patch" / "ozro.grf",
         cli_root / "patch" / "gefenia.grf",
         cli_root / "tmp" / "rdata.grf",
@@ -63,7 +63,7 @@ def default_grf_paths(cli_root: Path, client_dir: Path | None = None) -> list[Pa
     ]
     if client_dir:
         for name in (
-            "ozro_fix.grf",
+            "ozro_cutins.grf",
             "ozro.grf",
             "gefenia.grf",
             "rdata.grf",

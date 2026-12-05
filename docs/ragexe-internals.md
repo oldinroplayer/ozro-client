@@ -253,25 +253,21 @@ The white dropdown box + arrow is **baked into** `bg_login.tga`; moving the comb
 
 ## GRF layout (current)
 
-`patch/data.ini`:
+`patch/data.ini` (repo patch stack; full client may also list gefenia/rdata/…):
 
 ```
-1=ozro_fix.grf         # loading/sprites fix (highest)
-2=ozro.grf             # base custom: data/ + System/ - 91 entries
-3=gefenia.grf          # custom gefenia maps
-4=renewal2021.grf
-5=resources2021.grf
-6=rdata.grf            # renewal patch data; overrides some data.grf entries
-7=data.grf
+1=ozro_cutins.grf      # small overlays (cutins, etc.) — highest
+2=ozro.grf             # base custom: data/ + System/
+3=data.grf
 ```
 
-`ozro.grf` is the single custom base. It flattens the former `ozro_data.grf`, `ozro_ui.grf`, `ozro_maps.grf`, `ozro_fixes.grf`, and the loose `patch/System/` files: `msgstringtable.txt`, item/collection/cashshop textures, custom ground sprites, loading/background illustrations, map overrides, `clientinfo.xml`, `etcinfo.txt`, `System/itemInfo_EN.lua`, `System/OngoingQuestInfoList_True_EN.lub`, and `System/Towninfo*.lub`.
+`ozro.grf` is the single custom base. It flattens the former `ozro_data.grf`, `ozro_ui.grf`, `ozro_maps.grf`, `ozro_fixes.grf`, the old `ozro_fix.grf` contents (loading07–10 + Alchemist sprites), and the loose `patch/System/` files: `msgstringtable.txt`, item/collection/cashshop textures, custom ground sprites, loading/background illustrations, map overrides, `clientinfo.xml`, `etcinfo.txt`, `System/itemInfo_EN.lua`, `System/OngoingQuestInfoList_True_EN.lub`, and `System/Towninfo*.lub`.
 
-`ozro_fix.grf` is the override layer for small fixes: currently `loading07-10` and the Alchemist sprites.
+`ozro_cutins.grf` is the first-wins overlay for small assets (dialogue cutins today). Do not keep a redundant `ozro_fix.grf` once its files live in `ozro.grf`.
 
 The Lua VM opens some of these files with `io.open`/`dofile`, so `patch/System/` and `patch/data/` keep the minimum loose compatibility copy (`itemInfo`, quest list, `Towninfo`, `msgstringtable`, `signboardlist`, cashshop banner). The GRF remains canonical; run `tools/restore_loose.py` after changing it so both sides stay in parity. The web client mounts `System/` and `data/` at `/app/System` and `/app/data`.
 
-The distribution is a client: base GRFs + `ozro.grf` + `ozro_fix.grf` + `gefenia.grf` + `data.ini` + the loose compatibility files. `rdata.grf` goes before `data.grf` because it is renewal data and overrides some entries. Future fixes go in a new GRF at key 1 (first wins); the `.exe` is only touched in extreme cases. `tools/grf_pack.py` normalizes each path component from UTF-8-encoded mojibake to CP949.
+The distribution is a client: base GRFs + `ozro.grf` + optional first-wins overlays (`ozro_cutins.grf`, …) + `gefenia.grf` + `data.ini` + the loose compatibility files. `rdata.grf` goes before `data.grf` because it is renewal data and overrides some entries. Future fixes go in a new GRF at key 1 (first wins); the `.exe` is only touched in extreme cases. `tools/grf_pack.py` normalizes each path component from UTF-8-encoded mojibake to CP949.
 
 ## NPC signboards
 
@@ -285,7 +281,7 @@ The distribution is a client: base GRFs + `ozro.grf` + `ozro_fix.grf` + `gefenia
 - Empty `SignBoardList = {}` -> `SignBoardList_F.lua:30: attempt to index field '?' (a nil value)`.
 - Disable without error: one dummy entry:
   `MAPNAME="disabled", CELLX=0, CELLY=0, HEIGHT=0, ICONID=0, FILEPATH="", CONTENTS="", CHARCOLOR=0`.
-- Override via `ozro.grf` (data.ini key 2); small fixes go in `ozro_fix.grf` (key 1, first wins). `data/` does not override GRF entries without `DataFolderFirst`.
+- Override via `ozro.grf`; small overlays go in a key-1 GRF (e.g. `ozro_cutins.grf`). `data/` does not override GRF entries without `DataFolderFirst`.
 
 ## Towninfo load path
 

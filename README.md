@@ -13,7 +13,7 @@ Parche de cliente de Ragnarok Online para **OzRagnarok** (3 jugadores). Se manti
 patch/
   OzRo.exe
   data.ini
-  ozro_fix.grf      capa de fixes: loading/sprites (prioridad 1)
+  ozro_cutins.grf   cutins / overlays chicos (prioridad 1)
   ozro.grf          base custom: data/ + System/ (prioridad 2)
   gefenia.grf       mapas custom
   System/           Lua que el cliente abre desde disco
@@ -26,13 +26,15 @@ tools/restore_loose.py  materializa la capa Lua desde el GRF
 tmp/                pruebas y GRFs locales (ignorado por git)
 ```
 
-`ozro.grf` y `ozro_fix.grf` son la fuente canónica. `patch/System/` y `patch/data/`
-tienen la capa mínima que el Lua VM abre con `io.open`/`dofile`; no es opcional para
-el cliente web. `data.ini` ordena de mayor a menor prioridad (clave 1 gana) y
-`rdata.grf` va antes que `data.grf` porque es renewal y pisa algunas entradas.
-Un fix futuro es un GRF nuevo en la clave 1 más el `data.ini`; el `.exe` solo se
-toca en casos extremos. Después de tocar el GRF, corré `restore_loose.py` para
-mantener la paridad de `patch/System/` y `patch/data/`.
+`ozro.grf` es la base custom canónica. `ozro_cutins.grf` (u otro GRF nuevo en
+clave 1) es la capa first-wins para overlays chicos. `patch/System/` y
+`patch/data/` tienen la capa mínima que el Lua VM abre con `io.open`/`dofile`;
+no es opcional para el cliente web. `data.ini` ordena de mayor a menor
+prioridad (clave 1 gana) y `rdata.grf` va antes que `data.grf` porque es
+renewal y pisa algunas entradas. Un fix futuro es un GRF nuevo en la clave 1
+más el `data.ini`; el `.exe` solo se toca en casos extremos. Después de tocar
+el GRF, corré `restore_loose.py` para mantener la paridad de `patch/System/` y
+`patch/data/`.
 
 ## Items
 
@@ -40,7 +42,7 @@ mantener la paridad de `patch/System/` y `patch/data/`.
 - Al publicar, empaquetarlo en un fix GRF y correr `tools/restore_loose.py` para que el loose y el GRF queden en paridad.
 - Encoding mixto: texto visible en **ISO-8859-1/CP1252**; `ResourceName` vanilla en **CP949**; custom en ASCII (`ozro_*`).
 - Abrir y guardar el archivo como **ISO-8859-1 estricto** (no UTF-8 ni autodetectado). Los `ResourceName` coreanos se ven como mojibake y no se tocan. Comparar con `cmp` contra la extracción original para confirmar que no se corrompió.
-- Para añadir o corregir un item: editar `patch/System/itemInfo_EN.lua`, empaquetar `System/` e icono/collection en `patch/ozro_fix.grf` (o un fix nuevo) con `tools/grf_pack.py` y ponerlo como clave 1 en `data.ini`. Los BMP van en `data/texture/유저인터페이스/item|collection/<resource>.bmp`; alta en `rathena/db/import/item_db.yml` (fuera de este repo), probar con `@reloaditemdb` y `@item`, y repackear.
+- Para añadir o corregir un item: editar `patch/System/itemInfo_EN.lua`, empaquetar `System/` e icono/collection en un GRF first-wins (p.ej. `ozro_cutins.grf` o un fix fechado) con `tools/grf_pack.py` y ponerlo como clave 1 en `data.ini`. Los BMP van en `data/texture/유저인터페이스/item|collection/<resource>.bmp`; alta en `rathena/db/import/item_db.yml` (fuera de este repo), probar con `@reloaditemdb` y `@item`, y repackear.
 - `grf_pack.py` normaliza nombres de archivo mal codificados (UTF-8 de mojibake) a los bytes CP949 que espera el cliente.
 - Si el `ResourceName` es custom y falta el BMP de item o collection, el cliente muestra `Resource File Loading fail`.
 
@@ -97,11 +99,12 @@ Preferencias de estilo:
 `tools/grf.py` lee GRF v2, lista y extrae. `tools/grf_pack.py` empaqueta GRF v2:
 
 ```bash
-python3 tools/grf_pack.py --out patch/ozro_fix_YYYYMMDD.grf \
+python3 tools/grf_pack.py --out patch/ozro_overlay_YYYYMMDD.grf \
   --root data=/ruta/data --root System=/ruta/System
 ```
 
-Empaquetar un fix nuevo y ponerlo como clave 1 en `data.ini` evita tocar `ozro.grf`. El empaquetador normaliza cada componente de ruta a CP949.
+Empaquetar un fix nuevo (nombre libre) y ponerlo como clave 1 en `data.ini`
+evita tocar `ozro.grf`. El empaquetador normaliza cada componente de ruta a CP949.
 
 ```bash
 python3 tools/grf.py info tmp/rdata.grf
