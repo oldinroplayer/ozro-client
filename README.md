@@ -1,6 +1,6 @@
 # OzRo Client
 
-Parche de cliente de Ragnarok Online para **OzRagnarok** (3 jugadores). Se mantiene a mano, sin updater ni servicios web. Se edita `patch/`, se comprime en `dist/patch.zip` y se reparte por USB o link; cada jugador lo descomprime en la raíz de su cliente. Sitio informativo: `https://ro.ozkr.net/`.
+Parche de cliente de Ragnarok Online para **OzRagnarok** (3 jugadores). Se mantiene a mano, sin updater. Se edita `patch/` y al pushear a `master` un Action publica `patch.zip` en un release rodante; cada jugador lo descomprime en la raíz de su cliente. Sitio informativo: `https://ro.ozkr.net/`.
 
 ## Docs
 
@@ -20,7 +20,7 @@ patch/
   System/           Lua que el cliente abre desde disco
   data/             msgstringtable + Lua de UI
   OzRo.ico, Setup.exe, mfc100.dll
-dist/patch.zip      paquete manual para repartir
+dist/patch.zip      (local; el Action publica el zip en Releases)
 tools/grf.py        lector/extractor GRF v2
 tools/grf_pack.py   empaquetador GRF v2
 tools/restore_loose.py  materializa la capa Lua desde el GRF
@@ -165,5 +165,6 @@ Overrides PNG para modelos `.gr2`: `data/overrides/mobs/`.
 ## Enviar cambios
 
 1. Extraer, editar y reempaquetar el GRF correspondiente en `patch/`, y probar.
-2. Comprimir el contenido de `patch/` en `dist/patch.zip`.
-3. Repartir por USB o link; descomprimir en la raíz del cliente.
+2. Pushear a `master`. El Action `Release patch` comprime `patch/` y publica un release rodante con tag `patch` (un solo zip, se sobrescribe).
+3. Link estable: `https://github.com/ozkar-co/ozro-cli/releases/latest/download/patch.zip` — descomprimir en la raíz del cliente.
+4. Para forzar una publicación sin tocar `patch/`: Actions → Release patch → Run workflow.
