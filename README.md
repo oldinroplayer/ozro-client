@@ -95,6 +95,10 @@ Preferencias de estilo:
 - Ilustraciones: acuarela/lápiz de color, ligera inclinación en tres cuartos, sombra suave separada del objeto, fondo blanco.
 - Los perfiles hacen el postproceso local con Pillow; `--out` debe terminar en `.bmp`.
 
+## Sprites (recolor sin IA)
+
+`tools/spr_decode.py` / `tools/spr_encode.py`: decompilar un `.spr` a `tmp/spr_work/…` (PNG indexados + `spr.json` + paleta), editar en GIMP, recompilar a un `.spr` **nuevo** con validación de paleta/transparencia/tamaños. El `.act` donante se copia con `--copy-act`. No toca GRFs; el empaque (overwrite/append) es aparte. Detalle: `docs/client-assets.md`.
+
 ## GRF
 
 `tools/grf.py` lee GRF v2, lista y extrae. `tools/grf_pack.py` empaqueta GRF v2:

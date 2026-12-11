@@ -133,6 +133,35 @@ Reasons mob/npc gap: `no_identity` | `no_jobname` | `missing_sprite` (+ NPC `unr
 
 No hay “paquete de animación” aparte: sin `.act` no hay anim usable. Gap-fill siempre **spr+act juntos**.
 
+### Editar un sprite existente (recolor / tweak)
+
+Flujo estable sin IA: decompilar → GIMP (indexado) → recompilar a un archivo **nuevo**. Meterlo al GRF (overwrite o append) es un paso aparte.
+
+```bash
+# 1) Decompile → tmp/spr_work/<stem>/
+python3 tools/spr_decode.py \
+  --spr /ruta/4_m_04.spr \
+  --act /ruta/4_m_04.act \
+  --out tmp/spr_work/4_m_04 \
+  --suggested-stem ozro_othman
+
+# 2) Editar frames/NNN.png en GIMP en modo INDEXED (no RGB).
+
+# 3) Recompile → archivo nuevo (valida paleta, tamaños, transparencia)
+python3 tools/spr_encode.py \
+  --work tmp/spr_work/4_m_04 \
+  --out tmp/spr_out/ozro_othman.spr \
+  --copy-act
+```
+
+`spr.json` + `palette.json` guardan el contrato de recompile. El encoder falla si:
+- cambia el tamaño o la cantidad de frames
+- el PNG deja de ser indexado y aparecen RGB fuera de paleta
+- se pinta opaco con el color reservado del índice 0
+- la paleta embebida del PNG no coincide con `palette.json` (en modo P)
+
+Después: empaquetar `ozro_othman.spr` + `.act` con `grf_pack.py` / merge (overwrite vs entrada nueva) cuando quieras.
+
 ### Sonidos desde el ACT
 
 Los `.act` guardan nombres `.wav` **null-terminated** (pueden tener espacios, ej. `cru_holy cross.wav`).
