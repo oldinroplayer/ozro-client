@@ -435307,6 +435307,23 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[35006] = {
+		unidentifiedDisplayName = "Ticket de Archivo",
+		unidentifiedResourceName = "ÄíÆù",
+		unidentifiedDescriptionName = {
+			"Ticket del archivo de la biblioteca.",
+			"Se canjea por manuales y álbumes."
+		},
+		identifiedDisplayName = "Ticket de Archivo",
+		identifiedResourceName = "ÄíÆù",
+		identifiedDescriptionName = {
+			"Ticket del archivo de la biblioteca.",
+			"Se canjea por manuales y álbumes."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[35010] = {
 		unidentifiedDisplayName = "OzRo Apple",
 		unidentifiedResourceName = "ozro_apple",
