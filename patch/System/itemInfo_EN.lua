@@ -1987,17 +1987,19 @@ tbl = {
 		costume = false
 	},
 	[616] = {
-		unidentifiedDisplayName = "Old Card Album",
+		unidentifiedDisplayName = "Álbum de Cartas Viejo",
 		unidentifiedResourceName = "³°ÀºÄ«µåÃ¸",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Old Card Album",
+		unidentifiedDescriptionName = {
+			"Abre el álbum y obtienes 1 carta al azar.",
+			"________________________",
+			"^0000CCPeso:^000000 5"
+		},
+		identifiedDisplayName = "Álbum de Cartas Viejo",
 		identifiedResourceName = "³°ÀºÄ«µåÃ¸",
 		identifiedDescriptionName = {
-			"An antique album in which the power of a mysterious Card item is contained...",
+			"Abre el álbum y obtienes 1 carta al azar.",
 			"________________________",
-			"^0000CCType:^000000 Container",
-			"^0000CCEffect:^000000 Gives 1 random card",
-			"^0000CCWeight:^000000 5"
+			"^0000CCPeso:^000000 5"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -123307,15 +123309,25 @@ tbl = {
 		costume = false
 	},
 	[7803] = {
-		unidentifiedDisplayName = "Novice Battle Manual",
+		unidentifiedDisplayName = "Manual de Novato",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Novice Battle Manual",
+		unidentifiedDescriptionName = {
+			"Solo usable hasta el nivel 40.",
+			"Aumenta la experiencia base un 200% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Novato",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"Only usable by a character Level 40 or below. For 30 minutes, grants 3x exp for 30 minutes.",
+			"Solo usable hasta el nivel 40.",
+			"Aumenta la experiencia base un 200% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -137255,18 +137267,23 @@ tbl = {
 		costume = false
 	},
 	[12208] = {
-		unidentifiedDisplayName = "Battle Manual",
+		unidentifiedDisplayName = "Manual de Combate 50%",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 50% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Combate 50%",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"This well written, detailed manual explains effective battle methods.",
+			"Aumenta la experiencia base un 50% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCType:^000000 Supportive",
-			"^0000CCEffect:^000000 Experience gained +50%",
-			"^0000CCRental duration:^000000 30 minutes",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -137758,16 +137775,19 @@ tbl = {
 		costume = false
 	},
 	[12246] = {
-		unidentifiedDisplayName = "Mystical Card Album",
+		unidentifiedDisplayName = "Álbum de Cartas Místico",
 		unidentifiedResourceName = "³°ÀºÄ«µåÃ¸",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Mystical Card Album",
+		unidentifiedDescriptionName = {
+			"Abre el álbum y obtienes 1 carta al azar.",
+			"________________________",
+			"^0000CCPeso:^000000 5"
+		},
+		identifiedDisplayName = "Álbum de Cartas Místico",
 		identifiedResourceName = "³°ÀºÄ«µåÃ¸",
 		identifiedDescriptionName = {
-			"Powerful spirits are sealed within this album.",
-			"What will happen if the seal is undone?",
+			"Abre el álbum y obtienes 1 carta al azar.",
 			"________________________",
-			"^0000CCWeight:^000000 5"
+			"^0000CCPeso:^000000 5"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -138050,22 +138070,23 @@ tbl = {
 		costume = false
 	},
 	[12263] = {
-		unidentifiedDisplayName = "[NotForSale] Battle Manual",
+		unidentifiedDisplayName = "Manual de Combate 50%",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "[NotForSale] Battle Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 50% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 0"
+		},
+		identifiedDisplayName = "Manual de Combate 50%",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"This well written, detailed manual explains effective battle methods.",
+			"Aumenta la experiencia base un 50% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
 			"________________________",
-			"You can make [NotForSale] Battle Manual & Bubble Gum, f you bring this item and [NotForSale] Buggle Gum to one of the following NPC's:",
-			"^ffffff<NAVI>^4D4DFF[³ÉÅ¸ÀÓ]^000000<INFO>malangdo,208,163,0,100,0,0</INFO></NAVI>^000000",
-			"^ffffff<NAVI>^4D4DFF[³ÉÅ¸ÀÓ]^000000<INFO>moc_para01,26,174,0,100,0,0</INFO></NAVI>^000000",
-			"________________________",
-			"^0000CCType:^000000 Supportive",
-			"^0000CCEffect:^000000 Experience gained +50%",
-			"^0000CCRental duration:^000000 30 minutes",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 0"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -138858,17 +138879,21 @@ tbl = {
 		costume = false
 	},
 	[12312] = {
-		unidentifiedDisplayName = "Thick Battle Manual",
+		unidentifiedDisplayName = "Manual de Combate 50% (60 min)",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Thick Battle Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 50% durante 60 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"________________________",
+			"^0000CCPeso:^000000 0"
+		},
+		identifiedDisplayName = "Manual de Combate 50% (60 min)",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"A Battle Manual that takes twice as long to read.",
-			"150% Exp/Jexp for 60 minutes.",
-			"Can only be stored.",
+			"Aumenta la experiencia base un 50% durante 60 minutos.",
+			"No se acumula con otros manuales de combate.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 0"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -140464,16 +140489,21 @@ tbl = {
 		costume = false
 	},
 	[12411] = {
-		unidentifiedDisplayName = "HE Battle Manual",
+		unidentifiedDisplayName = "Manual de Combate 200% (15 min)",
 		unidentifiedResourceName = "¿À·¡µÈ¸¶¹ý¼­",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "HE Battle Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 200% durante 15 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Combate 200% (15 min)",
 		identifiedResourceName = "¿À·¡µÈ¸¶¹ý¼­",
 		identifiedDescriptionName = {
-			"This well written, detailed manual explains High Efficiency battle methods.",
-			"^000088EXP rate increases to 200% for 15 minutes.^000000",
+			"Aumenta la experiencia base un 200% durante 15 minutos.",
+			"No se acumula con otros manuales de combate.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -140950,17 +140980,21 @@ tbl = {
 		costume = false
 	},
 	[12439] = {
-		unidentifiedDisplayName = "Battle Manual",
+		unidentifiedDisplayName = "Manual de Combate 50%",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Old Battle Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 50% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Combate 50%",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"This well written, detailed manual explains effective battle methods.",
-			"^000088EXP rate increases to^000000",
-			"^000088150% for 30 minutes.^000000",
+			"Aumenta la experiencia base un 50% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -144457,90 +144491,114 @@ tbl = {
 		costume = false
 	},
 	[12690] = {
-		unidentifiedDisplayName = "Headgear Card Album",
+		unidentifiedDisplayName = "Álbum de Cartas de Cabeza",
 		unidentifiedResourceName = "³°ÀºÄ«µåÃ¸_»¡°­",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Headgear Card Album",
+		unidentifiedDescriptionName = {
+			"Abre el álbum y obtienes 1 carta de cabeza al azar.",
+			"________________________",
+			"^0000CCPeso:^000000 5"
+		},
+		identifiedDisplayName = "Álbum de Cartas de Cabeza",
 		identifiedResourceName = "³°ÀºÄ«µåÃ¸_»¡°­",
 		identifiedDescriptionName = {
-			"This album seems to contain the cards for headgears. It is pretty shabby which shows an old, unknown power.",
+			"Abre el álbum y obtienes 1 carta de cabeza al azar.",
 			"________________________",
-			"^0000CCWeight:^000000 5"
+			"^0000CCPeso:^000000 5"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[12691] = {
-		unidentifiedDisplayName = "Armor Card Album",
+		unidentifiedDisplayName = "Álbum de Cartas de Armadura",
 		unidentifiedResourceName = "³°ÀºÄ«µåÃ¸_±î¸Á",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Armor Card Album",
+		unidentifiedDescriptionName = {
+			"Abre el álbum y obtienes 1 carta de armadura al azar.",
+			"________________________",
+			"^0000CCPeso:^000000 5"
+		},
+		identifiedDisplayName = "Álbum de Cartas de Armadura",
 		identifiedResourceName = "³°ÀºÄ«µåÃ¸_±î¸Á",
 		identifiedDescriptionName = {
-			"This album seems to contain the cards for armors. It is pretty shabby which shows an old, unknown power.",
+			"Abre el álbum y obtienes 1 carta de armadura al azar.",
 			"________________________",
-			"^0000CCWeight:^000000 5"
+			"^0000CCPeso:^000000 5"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[12692] = {
-		unidentifiedDisplayName = "Shield Card Album",
+		unidentifiedDisplayName = "Álbum de Cartas de Escudo",
 		unidentifiedResourceName = "³°ÀºÄ«µåÃ¸_°¥»ö",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Shield Card Album",
+		unidentifiedDescriptionName = {
+			"Abre el álbum y obtienes 1 carta de escudo al azar.",
+			"________________________",
+			"^0000CCPeso:^000000 5"
+		},
+		identifiedDisplayName = "Álbum de Cartas de Escudo",
 		identifiedResourceName = "³°ÀºÄ«µåÃ¸_°¥»ö",
 		identifiedDescriptionName = {
-			"This album seems to contain the cards for shields. It is pretty shabby which shows an old, unknown power.",
+			"Abre el álbum y obtienes 1 carta de escudo al azar.",
 			"________________________",
-			"^0000CCWeight:^000000 5"
+			"^0000CCPeso:^000000 5"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[12693] = {
-		unidentifiedDisplayName = "Garment Card Album",
+		unidentifiedDisplayName = "Álbum de Cartas de Capa",
 		unidentifiedResourceName = "³°ÀºÄ«µåÃ¸_ÆÄ¶û",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Garment Card Album",
+		unidentifiedDescriptionName = {
+			"Abre el álbum y obtienes 1 carta de capa al azar.",
+			"________________________",
+			"^0000CCPeso:^000000 5"
+		},
+		identifiedDisplayName = "Álbum de Cartas de Capa",
 		identifiedResourceName = "³°ÀºÄ«µåÃ¸_ÆÄ¶û",
 		identifiedDescriptionName = {
-			"This album seems to contain the cards for garments. It is pretty shabby which shows an old, unknown power.",
+			"Abre el álbum y obtienes 1 carta de capa al azar.",
 			"________________________",
-			"^0000CCWeight:^000000 5"
+			"^0000CCPeso:^000000 5"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[12694] = {
-		unidentifiedDisplayName = "Shoes Card Album",
+		unidentifiedDisplayName = "Álbum de Cartas de Calzado",
 		unidentifiedResourceName = "³°ÀºÄ«µåÃ¸_ÃÊ·Ï",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Shoes Card Album",
+		unidentifiedDescriptionName = {
+			"Abre el álbum y obtienes 1 carta de calzado al azar.",
+			"________________________",
+			"^0000CCPeso:^000000 5"
+		},
+		identifiedDisplayName = "Álbum de Cartas de Calzado",
 		identifiedResourceName = "³°ÀºÄ«µåÃ¸_ÃÊ·Ï",
 		identifiedDescriptionName = {
-			"This album seems to contain the cards for shoes. It is pretty shabby which shows an old, unknown power.",
+			"Abre el álbum y obtienes 1 carta de calzado al azar.",
 			"________________________",
-			"^0000CCWeight:^000000 5"
+			"^0000CCPeso:^000000 5"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[12695] = {
-		unidentifiedDisplayName = "Accessory Card Album",
+		unidentifiedDisplayName = "Álbum de Cartas de Accesorio",
 		unidentifiedResourceName = "³°ÀºÄ«µåÃ¸_³ë¶û",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Accessory Card Album",
+		unidentifiedDescriptionName = {
+			"Abre el álbum y obtienes 1 carta de accesorio al azar.",
+			"________________________",
+			"^0000CCPeso:^000000 5"
+		},
+		identifiedDisplayName = "Álbum de Cartas de Accesorio",
 		identifiedResourceName = "³°ÀºÄ«µåÃ¸_³ë¶û",
 		identifiedDescriptionName = {
-			"This album seems to contain the cards for accessories. It is pretty shabby which shows an old, unknown power.",
+			"Abre el álbum y obtienes 1 carta de accesorio al azar.",
 			"________________________",
-			"^0000CCWeight:^000000 5"
+			"^0000CCPeso:^000000 5"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -144577,15 +144635,19 @@ tbl = {
 		costume = false
 	},
 	[12698] = {
-		unidentifiedDisplayName = "Weapon Card Album",
+		unidentifiedDisplayName = "Álbum de Cartas de Arma",
 		unidentifiedResourceName = "³°ÀºÄ«µåÃ¸_»¡°­",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Weapon Card Album",
+		unidentifiedDescriptionName = {
+			"Abre el álbum y obtienes 1 carta de arma al azar.",
+			"________________________",
+			"^0000CCPeso:^000000 5"
+		},
+		identifiedDisplayName = "Álbum de Cartas de Arma",
 		identifiedResourceName = "³°ÀºÄ«µåÃ¸_»¡°­",
 		identifiedDescriptionName = {
-			"This album seems to contain the cards for weapons. It is pretty shabby which shows an old, unknown power.",
+			"Abre el álbum y obtienes 1 carta de arma al azar.",
 			"________________________",
-			"^0000CCWeight:^000000 5"
+			"^0000CCPeso:^000000 5"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -144690,19 +144752,25 @@ tbl = {
 		costume = false
 	},
 	[12705] = {
-		unidentifiedDisplayName = "Noble Nameplate",
+		unidentifiedDisplayName = "Placa Noble",
 		unidentifiedResourceName = "±Ý¸ñ°ÉÀÌ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Noble Nameplate",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 100% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Requiere nivel base 90.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 10"
+		},
+		identifiedDisplayName = "Placa Noble",
 		identifiedResourceName = "±Ý¸ñ°ÉÀÌ",
 		identifiedDescriptionName = {
-			"An emblem given by the Emperor. Use it; your battle experience rate will increase for a certain period.",
-			"You will gain double experience for 30 minutes by using it.",
+			"Aumenta la experiencia base un 100% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Requiere nivel base 90.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 10",
-			"________________________",
-			"^0000CCRequirement:^000000",
-			"Base Level 90"
+			"^0000CCPeso:^000000 10"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -145613,17 +145681,25 @@ tbl = {
 		costume = false
 	},
 	[12766] = {
-		unidentifiedDisplayName = "[NotForSale] JOB Battle Manual",
+		unidentifiedDisplayName = "Manual de Oficio 25%",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "[NotForSale] JOB Battle Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia de oficio un 25% durante 30 minutos.",
+			"Se combina con los manuales de combate.",
+			"No se acumula con otros manuales de oficio.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 0"
+		},
+		identifiedDisplayName = "Manual de Oficio 25%",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"For 30 minutes:",
-			"Increases job experience gained by 25%.",
-			"Can be used together with Battle manual.",
+			"Aumenta la experiencia de oficio un 25% durante 30 minutos.",
+			"Se combina con los manuales de combate.",
+			"No se acumula con otros manuales de oficio.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 0"
+			"^0000CCPeso:^000000 0"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -146557,18 +146633,23 @@ tbl = {
 		costume = false
 	},
 	[12817] = {
-		unidentifiedDisplayName = "Old Card Album",
+		unidentifiedDisplayName = "Álbum de Cartas Viejo",
 		unidentifiedResourceName = "³°ÀºÄ«µåÃ¸",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Old Card Album",
+		unidentifiedDescriptionName = {
+			"Abre el álbum y obtienes 1 carta al azar y 1 caja de arma.",
+			"Requiere nivel base 80.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 0"
+		},
+		identifiedDisplayName = "Álbum de Cartas Viejo",
 		identifiedResourceName = "³°ÀºÄ«µåÃ¸",
 		identifiedDescriptionName = {
-			"An album that contain random card.",
+			"Abre el álbum y obtienes 1 carta al azar y 1 caja de arma.",
+			"Requiere nivel base 80.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 0",
-			"________________________",
-			"^0000CCRequirement:^000000",
-			"Base Level 80"
+			"^0000CCPeso:^000000 0"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -147352,18 +147433,23 @@ tbl = {
 		costume = false
 	},
 	[12872] = {
-		unidentifiedDisplayName = "Limited Battle Manual",
+		unidentifiedDisplayName = "Manual de Combate 60% (60 min)",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Limited Battle Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 60% durante 60 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Combate 60% (60 min)",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"Limited edition of the manual with more efficient fighting methods!",
-			"If you do what I tell you, I think it will grow quickly.",
+			"Aumenta la experiencia base un 60% durante 60 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
 			"________________________",
-			"^000088Increases experienced gained by 60% for 60 minutes.^000000",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -147844,22 +147930,25 @@ tbl = {
 		costume = false
 	},
 	[12900] = {
-		unidentifiedDisplayName = "Battle Manual Box(10)",
+		unidentifiedDisplayName = "Caja de Manuales de Combate 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual Box(10)",
+		unidentifiedDescriptionName = {
+			"Contiene 10 Manuales de Combate 50%.",
+			"________________________",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Combate 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box that contains 10 Battle Manuals.",
+			"Contiene 10 Manuales de Combate 50%.",
 			"________________________",
-			"This well written, detailed manual explains effective battle methods.",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCType:^000000 Supportive",
-			"^0000CCEffect:^000000 Experience gained +50%",
-			"^0000CCRental duration:^000000 30 minutes",
-			"^0000CCWeight:^000000 1",
-			"________________________",
-			"^0000CCBox Weight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -162701,48 +162790,50 @@ tbl = {
 		costume = false
 	},
 	[13598] = {
-		unidentifiedDisplayName = "Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manual de Combate 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual Box",
+		unidentifiedDescriptionName = {
+			"Contiene 1 Manual de Combate 50%.",
+			"________________________",
+			"El manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manual de Combate 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box contains 1 Battle Manual^000000",
-			"^0000CCQuantity:^000000 1^000000",
-			"Item description:",
+			"Contiene 1 Manual de Combate 50%.",
 			"________________________",
-			"This well written, detailed manual explains effective battle methods.",
+			"El manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCType:^000000 Supportive",
-			"^0000CCEffect:^000000 Experience gained +50%",
-			"^0000CCRental duration:^000000 30 minutes",
-			"^0000CCWeight:^000000 1",
-			"________________________",
-			"^0000CCBox Weight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[13599] = {
-		unidentifiedDisplayName = "Battle Manual Box(5)",
+		unidentifiedDisplayName = "Caja de Manuales de Combate 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual Box(5)",
+		unidentifiedDescriptionName = {
+			"Contiene 5 Manuales de Combate 50%.",
+			"________________________",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Combate 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box contains 1 Battle Manual^000000",
-			"^0000CCQuantity:^000000 5^000000",
-			"Item description:",
+			"Contiene 5 Manuales de Combate 50%.",
 			"________________________",
-			"This well written, detailed manual explains effective battle methods.",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCType:^000000 Supportive",
-			"^0000CCEffect:^000000 Experience gained +50%",
-			"^0000CCRental duration:^000000 30 minutes",
-			"^0000CCWeight:^000000 1",
-			"________________________",
-			"^0000CCBox Weight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -164434,38 +164525,50 @@ tbl = {
 		costume = false
 	},
 	[13695] = {
-		unidentifiedDisplayName = "Basic Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manuales de Combate 25%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual 25% Box",
+		unidentifiedDescriptionName = {
+			"Contiene 10 Manuales de Combate 25%.",
+			"________________________",
+			"Cada manual aumenta la experiencia base un 25% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Combate 25%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 25 Battle Manual 25% books inside.",
+			"Contiene 10 Manuales de Combate 25%.",
 			"________________________",
-			"^000088Exp rate is increased to 25% for 30 minutes^000000.",
+			"Cada manual aumenta la experiencia base un 25% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^FF0000This item is not refundable.^000000",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[13696] = {
-		unidentifiedDisplayName = "Greater Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manuales de Combate 100% (60 min)",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Greater Battle Manual Box",
+		unidentifiedDescriptionName = {
+			"Contiene 10 Manuales de Combate 100% (60 min).",
+			"________________________",
+			"Cada manual aumenta la experiencia base un 100% durante 60 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Combate 100% (60 min)",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 100 Greater Battle Manual books inside.",
+			"Contiene 10 Manuales de Combate 100% (60 min).",
 			"________________________",
-			"^000088Exp rate is increased to 100% for 30 minutes^000000.",
+			"Cada manual aumenta la experiencia base un 100% durante 60 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^FF0000This item is not refundable.^000000",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -165668,17 +165771,25 @@ tbl = {
 		costume = false
 	},
 	[13758] = {
-		unidentifiedDisplayName = "300% Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manuales de Combate 300%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual 300% Box",
+		unidentifiedDescriptionName = {
+			"Contiene 20 Manuales de Combate 300%.",
+			"________________________",
+			"Cada manual aumenta la experiencia base un 300% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Combate 300%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 20 Battle Manual 300%.",
+			"Contiene 20 Manuales de Combate 300%.",
 			"________________________",
-			"^FF0000This item is not refundable.^000000",
+			"Cada manual aumenta la experiencia base un 300% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -165768,19 +165879,25 @@ tbl = {
 		costume = false
 	},
 	[13764] = {
-		unidentifiedDisplayName = "Novice Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manuales de Novato",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Novice Battle Manual Box(5)",
+		unidentifiedDescriptionName = {
+			"Contiene 5 Manuales de Novato.",
+			"________________________",
+			"Cada manual aumenta la experiencia base un 200% durante 30 minutos. Solo usable hasta el nivel 40.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Novato",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 5 Novice Battle Manual.",
+			"Contiene 5 Manuales de Novato.",
 			"________________________",
-			"Only usable by a character Level 40 or below. For 30 minutes, grants 3x exp for 30 minutes.",
+			"Cada manual aumenta la experiencia base un 200% durante 30 minutos. Solo usable hasta el nivel 40.",
+			"Ligado al personaje.",
 			"________________________",
-			"^FF0000This item is not refundable.^000000",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -167172,18 +167289,25 @@ tbl = {
 		costume = false
 	},
 	[13843] = {
-		unidentifiedDisplayName = "Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manual de Combate 25%",
 		unidentifiedResourceName = "ÇÞºûÀÇ»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual Box",
+		unidentifiedDescriptionName = {
+			"Contiene 1 Manual de Combate 25%.",
+			"________________________",
+			"El manual aumenta la experiencia base un 25% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manual de Combate 25%",
 		identifiedResourceName = "ÇÞºûÀÇ»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 1 Battle Manual.",
-			"^000088Exp rate is increased to 25% for 30 minutes^000000.",
+			"Contiene 1 Manual de Combate 25%.",
 			"________________________",
-			"^FF0000This item is not refundable.^000000",
+			"El manual aumenta la experiencia base un 25% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -167486,17 +167610,25 @@ tbl = {
 		costume = false
 	},
 	[13861] = {
-		unidentifiedDisplayName = "Small Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manuales de Combate 50%",
 		unidentifiedResourceName = "¾×¼¼¼­¸®»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Small Battle Manual Box",
+		unidentifiedDescriptionName = {
+			"Contiene 4 Manuales de Combate 50%.",
+			"________________________",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Combate 50%",
 		identifiedResourceName = "¾×¼¼¼­¸®»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 4 Battle Manual.",
+			"Contiene 4 Manuales de Combate 50%.",
 			"________________________",
-			"^FF0000This item is not refundable.^000000",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -170055,26 +170187,25 @@ tbl = {
 		costume = false
 	},
 	[13990] = {
-		unidentifiedDisplayName = "Job Battle Manual Box(10)",
+		unidentifiedDisplayName = "Caja de Manuales de Oficio 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Job Battle Manual Box(10)",
+		unidentifiedDescriptionName = {
+			"Contiene 10 Manuales de Oficio 50%.",
+			"________________________",
+			"Cada manual aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Oficio 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box that contains",
-			"10 Job Battle Manuals.",
-			"^FF0000This box can only be traded and stored. The items inside are account bound.^000000",
+			"Contiene 10 Manuales de Oficio 50%.",
 			"________________________",
-			"This well written,",
-			"detailed manual",
-			"explains effective",
-			"battle methods.",
-			"^000088Job EXP rate increases to",
-			"150% for 30 minutes.",
-			"This bonus stacks with VIP and Battle Manuals to give an additional job bonus.^000000",
+			"Cada manual aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -173386,19 +173517,25 @@ tbl = {
 		costume = false
 	},
 	[14156] = {
-		unidentifiedDisplayName = "Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manuales de Combate 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual Box(10)",
+		unidentifiedDescriptionName = {
+			"Contiene 10 Manuales de Combate 50%.",
+			"________________________",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Combate 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box that contains",
-			"10 Battle Manuals.",
+			"Contiene 10 Manuales de Combate 50%.",
 			"________________________",
-			"Battle Manual - increase EXP rate to 150% for",
-			"a 30 minute duration.",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -174407,34 +174544,50 @@ tbl = {
 		costume = false
 	},
 	[14207] = {
-		unidentifiedDisplayName = "Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manual de Combate 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual Box",
+		unidentifiedDescriptionName = {
+			"Contiene 1 Manual de Combate 50%.",
+			"________________________",
+			"El manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manual de Combate 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 1 Battle Manual.",
+			"Contiene 1 Manual de Combate 50%.",
 			"________________________",
-			"^FF0000This item is not refundable.^000000",
+			"El manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[14208] = {
-		unidentifiedDisplayName = "Battle Manual Box(5)",
+		unidentifiedDisplayName = "Caja de Manuales de Combate 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual Box(5)",
+		unidentifiedDescriptionName = {
+			"Contiene 5 Manuales de Combate 50%.",
+			"________________________",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Combate 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A Box containing 5 Battlemanuals.",
-			"Battle Manual increases the amount of Exp/Jexp gained by 50% for 30 minutes.",
-			"Battle Manuals are untradable.",
+			"Contiene 5 Manuales de Combate 50%.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -174927,18 +175080,25 @@ tbl = {
 		costume = false
 	},
 	[14235] = {
-		unidentifiedDisplayName = "Battle Manual Box[2]",
+		unidentifiedDisplayName = "Caja de Manuales de Combate 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual 2 Box",
+		unidentifiedDescriptionName = {
+			"Contiene 2 Manuales de Combate 50%.",
+			"________________________",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Combate 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 2 Battle Manual.",
-			"Battle Manual :^000088 Exp rate is increased to 1.5% for 30 minutes^000000.",
+			"Contiene 2 Manuales de Combate 50%.",
 			"________________________",
-			"^FF0000This item is not refundable.^000000",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -177235,114 +177395,150 @@ tbl = {
 		costume = false
 	},
 	[14364] = {
-		unidentifiedDisplayName = "JOB Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manual de Oficio 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "JOB Battle Manual Box",
+		unidentifiedDescriptionName = {
+			"Contiene 1 Manual de Oficio 50%.",
+			"________________________",
+			"El manual aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manual de Oficio 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 1 JOB Battle Manual inside.",
+			"Contiene 1 Manual de Oficio 50%.",
 			"________________________",
-			"Job Battle Manual - Improves Job exp rate by 25% for 30 minutes. Works in combination with the normal battle manual.",
+			"El manual aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^000088Once this item is purchased, termination of contract is impossible. Also, this item is not refundable.",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[14365] = {
-		unidentifiedDisplayName = "JOB Battle Manual Box(5)",
+		unidentifiedDisplayName = "Caja de Manuales de Oficio 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "JOB Battle Manual Box(5)",
+		unidentifiedDescriptionName = {
+			"Contiene 5 Manuales de Oficio 50%.",
+			"________________________",
+			"Cada manual aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Oficio 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 5 JOB Battle Manual inside.",
+			"Contiene 5 Manuales de Oficio 50%.",
 			"________________________",
-			"Job Battle Manual - Improves Job exp rate by 25% for 30 minutes. Works in combination with the normal battle manual.",
+			"Cada manual aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^000088Once this item is purchased, termination of contract is impossible. Also, this item is not refundable.",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[14366] = {
-		unidentifiedDisplayName = "JOB Battle Manual Box(10)",
+		unidentifiedDisplayName = "Caja de Manuales de Oficio 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "JOB Battle Manual Box(10)",
+		unidentifiedDescriptionName = {
+			"Contiene 10 Manuales de Oficio 50%.",
+			"________________________",
+			"Cada manual aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Oficio 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 10 JOB Battle Manual inside.",
+			"Contiene 10 Manuales de Oficio 50%.",
 			"________________________",
-			"Job Battle Manual - Improves Job exp rate by 25% for 30 minutes. Works in combination with the normal battle manual.",
+			"Cada manual aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^000088Once this item is purchased, termination of contract is impossible. Also, this item is not refundable.",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[14367] = {
-		unidentifiedDisplayName = "JOB Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manual de Oficio 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "JOB Battle Manual Box",
+		unidentifiedDescriptionName = {
+			"Contiene 1 Manual de Oficio 50%.",
+			"________________________",
+			"El manual aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manual de Oficio 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 1 JOB Battle Manual inside.",
+			"Contiene 1 Manual de Oficio 50%.",
 			"________________________",
-			"Job Battle Manual - Improves Job exp rate by 25% for 30 minutes. Works in combination with the normal battle manual.",
+			"El manual aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^000088Once this item is purchased, termination of contract is impossible. Also, this item is not refundable.",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[14368] = {
-		unidentifiedDisplayName = "JOB Battle Manual Box(5)",
+		unidentifiedDisplayName = "Caja de Manuales de Oficio 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "JOB Battle Manual Box(5)",
+		unidentifiedDescriptionName = {
+			"Contiene 5 Manuales de Oficio 50%.",
+			"________________________",
+			"Cada manual aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Oficio 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 5 JOB Battle Manual inside.",
+			"Contiene 5 Manuales de Oficio 50%.",
 			"________________________",
-			"Job Battle Manual - Improves Job exp rate by 25% for 30 minutes. Works in combination with the normal battle manual.",
+			"Cada manual aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^000088Once this item is purchased, termination of contract is impossible. Also, this item is not refundable.",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[14369] = {
-		unidentifiedDisplayName = "JOB Battle Manual Box(10)",
+		unidentifiedDisplayName = "Caja de Manuales de Oficio 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "JOB Battle Manual Box(10)",
+		unidentifiedDescriptionName = {
+			"Contiene 10 Manuales de Oficio 50%.",
+			"________________________",
+			"Cada manual aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Oficio 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 10 JOB Battle Manual inside.",
+			"Contiene 10 Manuales de Oficio 50%.",
 			"________________________",
-			"Job Battle Manual - Improves Job exp rate by 25% for 30 minutes. Works in combination with the normal battle manual.",
+			"Cada manual aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^000088Once this item is purchased, termination of contract is impossible. Also, this item is not refundable.",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -179885,32 +180081,46 @@ tbl = {
 		costume = false
 	},
 	[14532] = {
-		unidentifiedDisplayName = "Basic Battle Manual",
+		unidentifiedDisplayName = "Manual de Combate 25%",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual 25%",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 25% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Combate 25%",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"A manual that explains the effective way of the battle. It is a very detailed and well composed manual.",
-			"^000088Exp rate is increased to 25% for 30 minutes^000000.",
+			"Aumenta la experiencia base un 25% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[14533] = {
-		unidentifiedDisplayName = "[NotForSale] Advanced Battle Manual",
+		unidentifiedDisplayName = "Manual de Combate 100% (60 min)",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "[NotForSale] Advanced Battle Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 100% durante 60 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Combate 100% (60 min)",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"A manual that explains the effective way of the battle. It is a very detailed and well composed manual.",
-			"^000088Exp rate is increased to 100% for 30 minutes^000000.",
+			"Aumenta la experiencia base un 100% durante 60 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -180133,18 +180343,23 @@ tbl = {
 		costume = false
 	},
 	[14545] = {
-		unidentifiedDisplayName = "Battle Manual X3",
+		unidentifiedDisplayName = "Manual de Combate 300%",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual X3",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 300% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Combate 300%",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"This well written, detailed manual explains Extremely Efficient battle methods.",
+			"Aumenta la experiencia base un 300% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCType:^000000 Supportive",
-			"^0000CCEffect:^000000 Experience gained +200%",
-			"^0000CCRental duration:^000000 30 minutes",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -180972,21 +181187,25 @@ tbl = {
 		costume = false
 	},
 	[14592] = {
-		unidentifiedDisplayName = "Job Battle Manual",
+		unidentifiedDisplayName = "Manual de Oficio 50%",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Job Battle Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Se combina con los manuales de combate.",
+			"No se acumula con otros manuales de oficio.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Oficio 50%",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"This well written,",
-			"detailed manual",
-			"explains effective",
-			"battle methods.",
-			"^000088Job EXP rate increases to",
-			"150% for 30 minutes.",
-			"This bonus stacks with VIP and Battle Manuals to give an additional job bonus.^000000",
+			"Aumenta la experiencia de oficio un 50% durante 30 minutos.",
+			"Se combina con los manuales de combate.",
+			"No se acumula con otros manuales de oficio.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -181205,15 +181424,25 @@ tbl = {
 		costume = false
 	},
 	[14606] = {
-		unidentifiedDisplayName = "JOB Battle Manual",
+		unidentifiedDisplayName = "Manual de Oficio 25%",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "JOB Battle Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia de oficio un 25% durante 30 minutos.",
+			"Se combina con los manuales de combate.",
+			"No se acumula con otros manuales de oficio.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Oficio 25%",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"Job Battle Manual - Improves Job exp rate by 25% for 30 minutes. Works in combination with the normal battle manual.",
+			"Aumenta la experiencia de oficio un 25% durante 30 minutos.",
+			"Se combina con los manuales de combate.",
+			"No se acumula con otros manuales de oficio.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -182587,18 +182816,25 @@ tbl = {
 		costume = false
 	},
 	[14765] = {
-		unidentifiedDisplayName = "Limited JOB Battle Manual",
+		unidentifiedDisplayName = "Manual de Oficio 35% (60 min)",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Limited JOB Battle Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia de oficio un 35% durante 60 minutos.",
+			"Se combina con los manuales de combate.",
+			"No se acumula con otros manuales de oficio.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Oficio 35% (60 min)",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"This well written, detailed limited edition manual explains effective battle methods.",
-			"It appears that allows you to grow faster.",
-			"^000088Job EXP rate increases to 35% for 60 minutes.^000000",
-			"This bonus stacks with other Battle Manuals to give an additional job bonus.",
+			"Aumenta la experiencia de oficio un 35% durante 60 minutos.",
+			"Se combina con los manuales de combate.",
+			"No se acumula con otros manuales de oficio.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -196359,18 +196595,23 @@ tbl = {
 		costume = false
 	},
 	[16267] = {
-		unidentifiedDisplayName = "HE Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manuales de Combate 200%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "HE Battle Manual Box",
+		unidentifiedDescriptionName = {
+			"Contiene 10 Manuales de Combate 200% (15 min).",
+			"________________________",
+			"Cada manual aumenta la experiencia base un 200% durante 15 minutos.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Combate 200%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 10 High Efficiency Battle Manuals.",
+			"Contiene 10 Manuales de Combate 200% (15 min).",
 			"________________________",
-			"High Efficiency Battle Manual - This well written, detailed manual explains High Efficiency battle methods.",
-			"^000088EXP rate increases to 200% for 15 minutes.",
+			"Cada manual aumenta la experiencia base un 200% durante 15 minutos.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -205765,38 +206006,50 @@ tbl = {
 		costume = false
 	},
 	[16808] = {
-		unidentifiedDisplayName = "Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manual de Combate 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual Box",
+		unidentifiedDescriptionName = {
+			"Contiene 1 Manual de Combate 50%.",
+			"________________________",
+			"El manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manual de Combate 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 1 Battle Manual.",
+			"Contiene 1 Manual de Combate 50%.",
 			"________________________",
-			"Battle Manual - Experience gained +50% for 30 minutes.",
+			"El manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^FF0000This item is not refundable.^000000",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[16809] = {
-		unidentifiedDisplayName = "Battle Manual Box(10)",
+		unidentifiedDisplayName = "Caja de Manuales de Combate 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual Box(10)",
+		unidentifiedDescriptionName = {
+			"Contiene 10 Manuales de Combate 50%.",
+			"________________________",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Combate 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 10 Battle Manuals.",
+			"Contiene 10 Manuales de Combate 50%.",
 			"________________________",
-			"Battle Manual - Experience gained +50% for 30 minutes.",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^FF0000This item is not refundable.^000000",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -206885,44 +207138,50 @@ tbl = {
 		costume = false
 	},
 	[16862] = {
-		unidentifiedDisplayName = "JOB Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manual de Oficio 25%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "JOB Battle Manual Box",
+		unidentifiedDescriptionName = {
+			"Contiene 1 Manual de Oficio 25%.",
+			"________________________",
+			"El manual aumenta la experiencia de oficio un 25% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manual de Oficio 25%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing a JOB Battle Manual.",
+			"Contiene 1 Manual de Oficio 25%.",
 			"________________________",
-			"A combat manual that increases job experience by 25% for 30 minutes when used. It is said to have opened a new horizon for combat manuals.",
-			"Works in combination with the normal battle manual.",
+			"El manual aumenta la experiencia de oficio un 25% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1",
-			"________________________",
-			"^FF0000This item is not refundable.^000000",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[16863] = {
-		unidentifiedDisplayName = "JOB Battle Manual Box(10)",
+		unidentifiedDisplayName = "Caja de Manuales de Oficio 25%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "JOB Battle Manual Box(10)",
+		unidentifiedDescriptionName = {
+			"Contiene 10 Manuales de Oficio 25%.",
+			"________________________",
+			"Cada manual aumenta la experiencia de oficio un 25% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Oficio 25%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 10 JOB Battle Manual.",
+			"Contiene 10 Manuales de Oficio 25%.",
 			"________________________",
-			"A combat manual that increases job experience by 25% for 30 minutes when used. It is said to have opened a new horizon for combat manuals.",
-			"Works in combination with the normal battle manual.",
+			"Cada manual aumenta la experiencia de oficio un 25% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1",
-			"________________________",
-			"^FF0000This item is not refundable.^000000",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -213016,39 +213275,50 @@ tbl = {
 		costume = false
 	},
 	[17171] = {
-		unidentifiedDisplayName = "Battle Manual Box(10)",
+		unidentifiedDisplayName = "Caja de Manuales de Combate 50%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Battle Manual Box(10)",
+		unidentifiedDescriptionName = {
+			"Contiene 10 Manuales de Combate 50% y 3 Manuales de Combate 50% ligados.",
+			"________________________",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Combate 50%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 10x Battle Manuals. This is special package with additional 3 [NotForSale] items.",
+			"Contiene 10 Manuales de Combate 50% y 3 Manuales de Combate 50% ligados.",
 			"________________________",
-			"Battle Manual - Increases Experience gained by 50% for 30 minutes.",
+			"Cada manual aumenta la experiencia base un 50% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^FF0000This item is not refundable.^000000",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[17172] = {
-		unidentifiedDisplayName = "JOB Battle Manual Box(10)",
+		unidentifiedDisplayName = "Caja de Manuales de Oficio 25%",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "JOB Battle Manual Box(10)",
+		unidentifiedDescriptionName = {
+			"Contiene 10 Manuales de Oficio 25% y 3 Manuales de Oficio 25% de recompensa.",
+			"________________________",
+			"Cada manual aumenta la experiencia de oficio un 25% durante 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales de Oficio 25%",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 10x JOB Battle Manuals. This is special package with additional 3 [NotForSale] items.",
+			"Contiene 10 Manuales de Oficio 25% y 3 Manuales de Oficio 25% de recompensa.",
 			"________________________",
-			"JOB Battle Manual - Increases Job Experience gained by 25% for 30 mins.",
-			"Can be used together with Battle Manual.",
+			"Cada manual aumenta la experiencia de oficio un 25% durante 30 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^FF0000This item is not refundable.^000000",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -213468,18 +213738,25 @@ tbl = {
 		costume = false
 	},
 	[17206] = {
-		unidentifiedDisplayName = "Limited Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manuales de Combate 60%",
 		unidentifiedResourceName = "Ä³½Ã»óÀÚ_³ë¶û",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Limited Battle Manual Box",
+		unidentifiedDescriptionName = {
+			"Contiene 3 Manuales de Combate 60% (60 min) y 1 Huevo Misterioso II.",
+			"________________________",
+			"Cada manual aumenta la experiencia base un 60% durante 60 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 0"
+		},
+		identifiedDisplayName = "Caja de Manuales de Combate 60%",
 		identifiedResourceName = "Ä³½Ã»óÀÚ_³ë¶û",
 		identifiedDescriptionName = {
-			"A box containing 3 Limited Battle Manuals.",
-			"You can also get a Mysterious Egg II.",
+			"Contiene 3 Manuales de Combate 60% (60 min) y 1 Huevo Misterioso II.",
 			"________________________",
-			"Limited Battle Manual - Increases experience gained by 60% for 60 minutes.",
+			"Cada manual aumenta la experiencia base un 60% durante 60 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^FF0000This item is not refundable.^000000"
+			"^0000CCPeso:^000000 0"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -216693,19 +216970,25 @@ tbl = {
 		costume = false
 	},
 	[17455] = {
-		unidentifiedDisplayName = "Premium Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manual Premium",
 		unidentifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Premium Battle Manual Box",
+		unidentifiedDescriptionName = {
+			"Contiene 1 Manual Premium.",
+			"________________________",
+			"El manual aumenta la experiencia base un 50% y la probabilidad de drop un 100% durante 144 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manual Premium",
 		identifiedResourceName = "¿À·¡µÈº¸¶ó»óÀÚ",
 		identifiedDescriptionName = {
-			"A box containing 1 Premium Battle Manual, which is available for 24 hours.",
+			"Contiene 1 Manual Premium.",
 			"________________________",
-			"A manual that explains the effective way of the battle. It is a very detailed and well composed manual.",
-			"^000088Increases experience gained by 50% and drop rate by 100%.^000000.",
-			"* Caution: Battle Manual, Bubble Gum and other items with the same effect as the effect does not stack.",
+			"El manual aumenta la experiencia base un 50% y la probabilidad de drop un 100% durante 144 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -217647,20 +217930,27 @@ tbl = {
 		costume = false
 	},
 	[17520] = {
-		unidentifiedDisplayName = "Limited Battle Manual Box",
+		unidentifiedDisplayName = "Caja de Manuales Limitados",
 		unidentifiedResourceName = "Ä³½Ã»óÀÚ_³ë¶û",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Limited Battle Manual Box",
+		unidentifiedDescriptionName = {
+			"Contiene 3 Manuales de Combate 60% (60 min) y 2 Manuales de Oficio 35% (60 min).",
+			"________________________",
+			"El manual de combate aumenta la experiencia base un 60% durante 60 minutos.",
+			"El manual de oficio aumenta la experiencia de oficio un 35% durante 60 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Caja de Manuales Limitados",
 		identifiedResourceName = "Ä³½Ã»óÀÚ_³ë¶û",
 		identifiedDescriptionName = {
-			"A box containing 3 Limited Battle Manual and 2 Limited JOB Battle Manual.",
+			"Contiene 3 Manuales de Combate 60% (60 min) y 2 Manuales de Oficio 35% (60 min).",
 			"________________________",
-			"Limited Battle Manual - ^000088Increases experienced gained by 60% for 60 minutes.^000000",
-			"Limited JOB Battle Manual - ^000088Job EXP rate increases to 35% for 60 minutes.^000000",
+			"El manual de combate aumenta la experiencia base un 60% durante 60 minutos.",
+			"El manual de oficio aumenta la experiencia de oficio un 35% durante 60 minutos.",
+			"Ligado al personaje.",
 			"________________________",
-			"^FF0000This item is not refundable.^000000",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -286940,19 +287230,25 @@ tbl = {
 		costume = false
 	},
 	[22614] = {
-		unidentifiedDisplayName = "Premium Manual",
+		unidentifiedDisplayName = "Manual Premium",
 		unidentifiedResourceName = "¾ß°¡ÇÒ¸Ó´Ï¸¶¹ý¼­",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Premium Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 50% durante 144 minutos.",
+			"Aumenta la probabilidad de drop un 100% durante 144 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 0"
+		},
+		identifiedDisplayName = "Manual Premium",
 		identifiedResourceName = "¾ß°¡ÇÒ¸Ó´Ï¸¶¹ý¼­",
 		identifiedDescriptionName = {
-			"^000088Rental Item^000000",
-			"Written by veteran adventurer, with this guide you can get more efficiency when you kill monsters.",
+			"Aumenta la experiencia base un 50% durante 144 minutos.",
+			"Aumenta la probabilidad de drop un 100% durante 144 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
 			"________________________",
-			"^00008830Increases experience by 50% and item drop rate by 100% for 30 minutes.^000000",
-			"Warning - The battle manual and gum don't add to their effect in this book.",
-			"________________________",
-			"^0000CCWeight:^000000 0"
+			"^0000CCPeso:^000000 0"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -287230,32 +287526,38 @@ tbl = {
 		costume = false
 	},
 	[22653] = {
-		unidentifiedDisplayName = "Wet Card Album",
+		unidentifiedDisplayName = "Álbum de Cartas Mojado",
 		unidentifiedResourceName = "¹°¿¡Á¥ÀºÄ«µå¾Ù¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Wet Card Album",
+		unidentifiedDescriptionName = {
+			"Abre el álbum y obtienes 1 álbum de cartas al azar.",
+			"________________________",
+			"^0000CCPeso:^000000 5"
+		},
+		identifiedDisplayName = "Álbum de Cartas Mojado",
 		identifiedResourceName = "¹°¿¡Á¥ÀºÄ«µå¾Ù¹ü",
 		identifiedDescriptionName = {
-			"This completely wet the album card are seriously damaged.",
-			"Inside of the album, the cards is a big thick and may be perfect.",
+			"Abre el álbum y obtienes 1 álbum de cartas al azar.",
 			"________________________",
-			"^0000CCWeight:^000000 5"
+			"^0000CCPeso:^000000 5"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[22654] = {
-		unidentifiedDisplayName = "Golden Seal Card",
+		unidentifiedDisplayName = "Sello de Carta Dorado",
 		unidentifiedResourceName = "È²±ÝÀÎÀåÄ«µå",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Golden Seal Card",
+		unidentifiedDescriptionName = {
+			"Abre el sello y obtienes 1 carta al azar.",
+			"________________________",
+			"^0000CCPeso:^000000 5"
+		},
+		identifiedDisplayName = "Sello de Carta Dorado",
 		identifiedResourceName = "È²±ÝÀÎÀåÄ«µå",
 		identifiedDescriptionName = {
-			"Gorgeous card, decorated with gold leaf.",
-			"Is stamped into a shape with words that say it contains very valuable cards.",
+			"Abre el sello y obtienes 1 carta al azar.",
 			"________________________",
-			"^0000CCWeight:^000000 5"
+			"^0000CCPeso:^000000 5"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -291419,19 +291721,25 @@ tbl = {
 		costume = false
 	},
 	[22979] = {
-		unidentifiedDisplayName = "[NotForSale] Battle Manual & Bubble Gum",
+		unidentifiedDisplayName = "Manual de Combate y Chicle",
 		unidentifiedResourceName = "ÀüÅõ±³¹üÇ³¼±²­",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "[NotForSale] Battle Manual & Bubble Gum",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 50% durante 30 minutos.",
+			"Aumenta la probabilidad de drop un 100% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 0"
+		},
+		identifiedDisplayName = "Manual de Combate y Chicle",
 		identifiedResourceName = "ÀüÅõ±³¹üÇ³¼±²­",
 		identifiedDescriptionName = {
-			"A set of chewy and sweet bubble gum with a written description of more efficient combat methods.",
-			"Somehow, you feel like you're growing fast and you'll feel like you're going to defeat all the monsters you meet.",
+			"Aumenta la experiencia base un 50% durante 30 minutos.",
+			"Aumenta la probabilidad de drop un 100% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
 			"________________________",
-			"^000088Experience gained is increased by 50% for 30 minutes.^000000",
-			"^000088Item Drop Chance is increased by 100% for 30 minutes.^000000",
-			"________________________",
-			"^0000CCWeight:^000000 0"
+			"^0000CCPeso:^000000 0"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -389122,20 +389430,23 @@ tbl = {
 		costume = false
 	},
 	[100081] = {
-		unidentifiedDisplayName = "[NotForSale] Advanced Combat Manual",
+		unidentifiedDisplayName = "Manual de Combate 200% (60 min)",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "[NotForSale] Advanced Combat Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 200% durante 60 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 0"
+		},
+		identifiedDisplayName = "Manual de Combate 200% (60 min)",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"A manual that describes more efficient combat methods. If I do what I say, I think I will grow faster for some reason.",
+			"Aumenta la experiencia base un 200% durante 60 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
 			"________________________",
-			"^000088Increases experience gained by 200% for 60 minutes.^000000",
-			"^ff0000Warning: Different types of battle manuals and effects do not stack.^000000",
-			"________________________",
-			"(This item will be deleted on November 4, 2020.)",
-			"________________________",
-			"^0000CCWeight:^000000 0"
+			"^0000CCPeso:^000000 0"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -391828,37 +392139,44 @@ tbl = {
 		costume = false
 	},
 	[100351] = {
-		unidentifiedDisplayName = "Core Combat Manual",
+		unidentifiedDisplayName = "Manual de Combate 100% (15 min)",
 		unidentifiedResourceName = "Core_Battle_Manual",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Core Combat Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 100% durante 15 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Combate 100% (15 min)",
 		identifiedResourceName = "Core_Battle_Manual",
 		identifiedDescriptionName = {
-			"A manual that records more efficient combat methods. If I do what I tell them, I think I will grow faster for some reason.",
+			"Aumenta la experiencia base un 100% durante 15 minutos.",
+			"No se acumula con otros manuales de combate.",
 			"________________________",
-			"^0000CCEffect:^000000",
-			"Increases experience gained by 100% for 15 minutes.",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[100352] = {
-		unidentifiedDisplayName = "Real Combat Manual",
+		unidentifiedDisplayName = "Manual de Combate Real",
 		unidentifiedResourceName = "Real_Battle_Manual",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Real Combat Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 100% durante 60 minutos.",
+			"Aumenta la velocidad de movimiento durante 10 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Combate Real",
 		identifiedResourceName = "Real_Battle_Manual",
 		identifiedDescriptionName = {
-			"A manual that records more efficient combat methods. If I do what I tell them, I think I will grow faster for some reason.",
+			"Aumenta la experiencia base un 100% durante 60 minutos.",
+			"Aumenta la velocidad de movimiento durante 10 minutos.",
+			"No se acumula con otros manuales de combate.",
 			"________________________",
-			"^0000CCEffect:^000000",
-			"Increases experience gained by 100% for 60 minutes.",
-			"Increases movement speed for 10 minutes.",
-			"________________________",
-			"^0000CCWeight:^000000 1"
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -435324,6 +435642,54 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[35007] = {
+		unidentifiedDisplayName = "Manual de Combate 100%",
+		unidentifiedResourceName = "ÀüÅõ±³¹ü",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 100% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Combate 100%",
+		identifiedResourceName = "ÀüÅõ±³¹ü",
+		identifiedDescriptionName = {
+			"Aumenta la experiencia base un 100% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[35008] = {
+		unidentifiedDisplayName = "Manual de Oficio 100%",
+		unidentifiedResourceName = "ÀüÅõ±³¹ü",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia de oficio un 100% durante 30 minutos.",
+			"Se combina con los manuales de combate.",
+			"No se acumula con otros manuales de oficio.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Oficio 100%",
+		identifiedResourceName = "ÀüÅõ±³¹ü",
+		identifiedDescriptionName = {
+			"Aumenta la experiencia de oficio un 100% durante 30 minutos.",
+			"Se combina con los manuales de combate.",
+			"No se acumula con otros manuales de oficio.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[35010] = {
 		unidentifiedDisplayName = "OzRo Apple",
 		unidentifiedResourceName = "ozro_apple",
@@ -436537,20 +436903,21 @@ tbl = {
 	},
 	[12495] = {
 		Server = "iRO",
-		unidentifiedDisplayName = "[Event] Battle Manual",
+		unidentifiedDisplayName = "Manual de Combate 50%",
 		unidentifiedResourceName = "ÀüÅõ±³¹ü",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "[Event] Battle Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 50% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Manual de Combate 50%",
 		identifiedResourceName = "ÀüÅõ±³¹ü",
 		identifiedDescriptionName = {
-			"This well written, detailed manual explains effective battle methods.",
-			"_______________________",
-			"^ff0000This item cannot be traded with other accounts.^000000",
-			"_______________________",
-			"^0000CCType:^000000 Supportive",
-			"^0000CCEffect:^000000 Experience gained +150%",
-			"^0000CCDuration:^000000 30 minutes",
-			"^0000CCWeight:^000000 0"
+			"Aumenta la experiencia base un 50% durante 30 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -454662,36 +455029,46 @@ tbl = {
 		costume = false
 	},
 	[101474] = {
-		unidentifiedDisplayName = "Booster Battle Manual",
+		unidentifiedDisplayName = "Manual de Combate 100% (60 min)",
 		unidentifiedResourceName = "Core_Battle_Manual",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Booster Battle Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 100% durante 60 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 0"
+		},
+		identifiedDisplayName = "Manual de Combate 100% (60 min)",
 		identifiedResourceName = "Core_Battle_Manual",
 		identifiedDescriptionName = {
-			"A manual that records the effective fighting methods supported by the Booster Call.",
-			"If you do what you're told, you'll grow faster somehow.",
-			"^000088EXP rate increases to 100% for 60 minutes.^000000",
-			"^ff0000Warning: The effect does not stack with other types of Battle Manuals.^000000",
-			"_______________________",
-			"^0000CCWeight:^000000 0"
+			"Aumenta la experiencia base un 100% durante 60 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 0"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[101475] = {
-		unidentifiedDisplayName = "Booster Advanced Battle Manual",
+		unidentifiedDisplayName = "Manual de Combate 200% (60 min)",
 		unidentifiedResourceName = "Real_Battle_Manual",
-		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Booster Advanced Battle Manual",
+		unidentifiedDescriptionName = {
+			"Aumenta la experiencia base un 200% durante 60 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 0"
+		},
+		identifiedDisplayName = "Manual de Combate 200% (60 min)",
 		identifiedResourceName = "Real_Battle_Manual",
 		identifiedDescriptionName = {
-			"A manual that records the effective fighting methods supported by the Booster Call.",
-			"If you do what you're told, you'll grow faster somehow.",
-			"^000088EXP rate increases to 200% for 60 minutes.^000000",
-			"^ff0000Warning: The effect does not stack with other types of Battle Manuals.^000000",
-			"_______________________",
-			"^0000CCWeight:^000000 0"
+			"Aumenta la experiencia base un 200% durante 60 minutos.",
+			"No se acumula con otros manuales de combate.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 0"
 		},
 		slotCount = 0,
 		ClassNum = 0,
