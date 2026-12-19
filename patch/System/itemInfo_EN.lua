@@ -435690,6 +435690,25 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[35009] = {
+		unidentifiedDisplayName = "Llave de aeropuerto",
+		unidentifiedResourceName = "½Ã°èÅ¾¿­¼è",
+		unidentifiedDescriptionName = {
+			"Abre el depósito de las terminales aéreas.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Llave de aeropuerto",
+		identifiedResourceName = "½Ã°èÅ¾¿­¼è",
+		identifiedDescriptionName = {
+			"Abre el depósito de las terminales aéreas.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[35010] = {
 		unidentifiedDisplayName = "OzRo Apple",
 		unidentifiedResourceName = "ozro_apple",
