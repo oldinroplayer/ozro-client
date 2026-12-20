@@ -435732,6 +435732,31 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[35011] = {
+		unidentifiedDisplayName = "Bendición de Ludovico",
+		unidentifiedResourceName = "³°ÀºµÎ·ç¸¶¸®",
+		unidentifiedDescriptionName = {
+			"Bendición del sepulturero de Prontera.",
+			"Si caes, te levantas con la mitad de la vida.",
+			"Dura 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		identifiedDisplayName = "Bendición de Ludovico",
+		identifiedResourceName = "³°ÀºµÎ·ç¸¶¸®",
+		identifiedDescriptionName = {
+			"Bendición del sepulturero de Prontera.",
+			"Si caes, te levantas con la mitad de la vida.",
+			"Dura 30 minutos.",
+			"Ligado al personaje.",
+			"________________________",
+			"^0000CCPeso:^000000 1"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[1100] = {
 		Server = "jRO",
 		unidentifiedDisplayName = "Unidentified Sword",
