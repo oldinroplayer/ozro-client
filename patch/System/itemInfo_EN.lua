@@ -135728,72 +135728,72 @@ tbl = {
 		costume = false
 	},
 	[12114] = {
-		unidentifiedDisplayName = "Fire Elemental Converter",
+		unidentifiedDisplayName = "Conversor elemental de Fuego",
 		unidentifiedResourceName = "¿¤¸®¸àÅ»_È­",
 		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Fire Elemental Converter",
+		identifiedDisplayName = "Conversor elemental de Fuego",
 		identifiedResourceName = "¿¤¸®¸àÅ»_È­",
 		identifiedDescriptionName = {
-			"Temporarily enchants the user's weapon with the Fire elemental.",
+			"Encanta temporalmente el arma con el elemento Fuego.",
 			"________________________",
-			"^0000CCType:^000000 Magic scroll",
-			"^0000CCEffect:^000000 Endows equipped weapon with Fire elemental",
-			"^0000CCRental duration:^000000 3 minutes",
-			"^0000CCWeight:^000000 1"
+			"^0000CCTipo:^000000 Pergamino mágico",
+			"^0000CCEfecto:^000000 Imbuye el arma equipada con elemento Fuego",
+			"^0000CCDuración:^000000 20 minutos",
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[12115] = {
-		unidentifiedDisplayName = "Water Elemental Converter",
+		unidentifiedDisplayName = "Conversor elemental de Agua",
 		unidentifiedResourceName = "¿¤¸®¸àÅ»_¼ö",
 		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Water Elemental Converter",
+		identifiedDisplayName = "Conversor elemental de Agua",
 		identifiedResourceName = "¿¤¸®¸àÅ»_¼ö",
 		identifiedDescriptionName = {
-			"Temporarily enchants the user's weapon with the Water elemental.",
+			"Encanta temporalmente el arma con el elemento Agua.",
 			"________________________",
-			"^0000CCType:^000000 Magic scroll",
-			"^0000CCEffect:^000000 Endows equipped weapon with Water elemental",
-			"^0000CCRental duration:^000000 3 minutes",
-			"^0000CCWeight:^000000 1"
+			"^0000CCTipo:^000000 Pergamino mágico",
+			"^0000CCEfecto:^000000 Imbuye el arma equipada con elemento Agua",
+			"^0000CCDuración:^000000 20 minutos",
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[12116] = {
-		unidentifiedDisplayName = "Earth Elemental Converter",
+		unidentifiedDisplayName = "Conversor elemental de Tierra",
 		unidentifiedResourceName = "¿¤¸®¸àÅ»_Áö",
 		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Earth Elemental Converter",
+		identifiedDisplayName = "Conversor elemental de Tierra",
 		identifiedResourceName = "¿¤¸®¸àÅ»_Áö",
 		identifiedDescriptionName = {
-			"Temporarily enchants the user's weapon with the earth elemental.",
+			"Encanta temporalmente el arma con el elemento Tierra.",
 			"________________________",
-			"^0000CCType:^000000 Magic scroll",
-			"^0000CCEffect:^000000 Endows equipped weapon with Earth elemental",
-			"^0000CCRental duration:^000000 3 minutes",
-			"^0000CCWeight:^000000 1"
+			"^0000CCTipo:^000000 Pergamino mágico",
+			"^0000CCEfecto:^000000 Imbuye el arma equipada con elemento Tierra",
+			"^0000CCDuración:^000000 20 minutos",
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[12117] = {
-		unidentifiedDisplayName = "Wind Elemental Converter",
+		unidentifiedDisplayName = "Conversor elemental de Viento",
 		unidentifiedResourceName = "¿¤¸®¸àÅ»_Ç³",
 		unidentifiedDescriptionName = { "" },
-		identifiedDisplayName = "Wind Elemental Converter",
+		identifiedDisplayName = "Conversor elemental de Viento",
 		identifiedResourceName = "¿¤¸®¸àÅ»_Ç³",
 		identifiedDescriptionName = {
-			"Temporarily enchants the user's weapon with the Wind elemental.",
+			"Encanta temporalmente el arma con el elemento Viento.",
 			"________________________",
-			"^0000CCType:^000000 Magic scroll",
-			"^0000CCEffect:^000000 Endows equipped weapon with Wind elemental",
-			"^0000CCRental duration:^000000 3 minutes",
-			"^0000CCWeight:^000000 1"
+			"^0000CCTipo:^000000 Pergamino mágico",
+			"^0000CCEfecto:^000000 Imbuye el arma equipada con elemento Viento",
+			"^0000CCDuración:^000000 20 minutos",
+			"^0000CCPeso:^000000 1"
 		},
 		slotCount = 0,
 		ClassNum = 0,
