@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Arranca OzRo en Linux. Si falta el prefix, corre setup.sh primero.
+# La resolución se cambia con ./setup.sh
 # Uso: ./ozro.sh
 set -euo pipefail
 

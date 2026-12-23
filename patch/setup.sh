@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# Prepara Linux para jugar OzRo: Wine, libs 32-bit y un prefix propio.
+# Prepara Linux para jugar OzRo: Wine, libs 32-bit, prefix propio y Setup.exe.
 # Uso: ./setup.sh
+# Se puede volver a correr para cambiar resolución u otras opciones gráficas.
 set -euo pipefail
 
 CLIENT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -150,8 +151,20 @@ configure_prefix() {
   wine reg delete 'HKCU\Software\Wine\Direct3D' /v DirectDrawRenderer /f >/dev/null 2>&1 || true
 }
 
+open_setup() {
+  if [[ -z "${DISPLAY:-}" && -z "${WAYLAND_DISPLAY:-}" ]]; then
+    die "hace falta una sesión gráfica para abrir Setup.exe"
+  fi
+  wine_env
+  export WINEDLLOVERRIDES="ddraw,d3dimm,d3d8,d3d9=b;mscoree,mshtml="
+  log "Abriendo Ragnarok Setup. Elegí resolución y pulsá OK."
+  cd "$CLIENT_DIR"
+  wine Setup.exe
+}
+
 main() {
   need_file OzRo.exe
+  need_file Setup.exe
   need_file data.ini
   need_file data.grf
 
@@ -159,10 +172,12 @@ main() {
   init_prefix
   configure_prefix
   date -Iseconds >"$STAMP"
+  open_setup
 
   log "Listo."
   log "Prefix: $PREFIX"
   log "Para jugar: ./ozro.sh"
+  log "Para cambiar resolución: ./setup.sh"
 }
 
 main "$@"
