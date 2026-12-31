@@ -1,0 +1,3 @@
+# Client files must stay byte-identical (CRLF, Latin-1/CP949, binaries).
+patch/data/** -text
+patch/System/** -text
