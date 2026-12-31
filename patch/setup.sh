@@ -176,7 +176,7 @@ main() {
 
   log "Listo."
   log "Prefix: $PREFIX"
-  log "Para jugar: ./ozro.sh"
+  log "Para jugar: ./OzRo"
   log "Para cambiar resolución: ./setup.sh"
 }
 
